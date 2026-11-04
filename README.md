@@ -1,6 +1,6 @@
-# Punto Smart – Descargas
+# Yupay – Descargas
 
-Instaladores oficiales de **Punto Smart**, el sistema de ventas y facturación para comercios.
+Instaladores oficiales de **Yupay**, el sistema de ventas y facturación para comercios.
 
 👉 Descargá la última versión desde la sección [Releases](../../releases/latest).
 
